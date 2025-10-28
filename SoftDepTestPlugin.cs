@@ -21,7 +21,7 @@ public partial class SoftDepTestPlugin : BaseUnityPlugin
         }
         else
         {
-            IntermediateClass.Activate();
+            // IntermediateClass.Activate();
         }
 
         PlayerData.CreateNewSingleton(false);
